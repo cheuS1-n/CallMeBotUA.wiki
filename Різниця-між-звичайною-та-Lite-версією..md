@@ -6,4 +6,6 @@ Lite версія має всього лиш 1 команду, all, яка "за
 
 # Різниця
 
+![image](https://github.com/cheuS1-n/CallMeBotUA/assets/50949667/f64a026d-ba9a-489f-9e4a-c0a0323dd1f2)
+
 
