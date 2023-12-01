@@ -8,4 +8,6 @@ Lite версія має всього лиш 1 команду, all, яка "за
 
 ![image](https://github.com/cheuS1-n/CallMeBotUA/assets/50949667/f64a026d-ba9a-489f-9e4a-c0a0323dd1f2)
 
+[Роз'яснення на рахунок налаштувань](https://github.com/cheuS1-n/CallMeBotUA/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B8#%D1%80%D0%BE%D0%B7%D0%B1%D1%96%D1%80-%D0%BE%D0%BF%D1%86%D1%96%D0%B9)
+
 
